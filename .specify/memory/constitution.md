@@ -1,55 +1,33 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Project Constitution: Physical AI Book
 
-## Core Principles
+## 1. Vision
+To empower beginners to intermediate learners with practical knowledge and hands-on experience in Physical AI, fostering a deeper understanding and enabling them to build their own intelligent systems.
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+## 2. Core Principles
+### Principle 1: Hands-on Learning
+The book prioritizes practical exercises and projects, ensuring readers actively apply concepts and build tangible Physical AI systems.
+### Principle 2: Clarity and Accessibility
+Complex topics are explained in clear, concise language, making Physical AI accessible to a broad audience from beginners to intermediate learners.
+### Principle 3: Community and Collaboration
+The project encourages readers to engage with a vibrant community, share their work, and contribute to the evolving field of Physical AI.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+## 3. Success Criteria
+- **Reader Engagement:** High rates of completion for hands-on projects and positive feedback on practical applicability.
+- **Knowledge Acquisition:** Readers demonstrate a solid understanding of core Physical AI concepts and can confidently apply them.
+- **Community Growth:** A thriving community of learners and builders actively discusses and shares Physical AI projects.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+## 4. Constraints
+- **Target Audience:** Content must be suitable for beginners to intermediate learners, avoiding overly advanced concepts or prerequisites.
+- **Technology Stack:** Docusaurus must be used for all documentation, ensuring a consistent and user-friendly experience.
+- **Resource Limitations:** Development and publishing must adhere to reasonable resource and time constraints.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+## 5. Stakeholders
+- **Readers:** Beginners to intermediate learners interested in Physical AI.
+- **Authors/Contributors:** Individuals responsible for creating and maintaining the book's content.
+- **Reviewers:** Experts providing feedback on technical accuracy and pedagogical effectiveness.
+- **Publishing Platform:** Docusaurus, as the chosen documentation framework.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
-
-### [PRINCIPLE_6_NAME]
-
-
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
-
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
-
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+## 6. Brand Voice
+**Informative and Encouraging:** A guiding and supportive tone that simplifies complex ideas and motivates readers to explore and build.
+**Practical and Engaging:** Focus on real-world applications and interactive learning to keep readers captivated.
+**Modern and Approachable:** Utilizing clear, contemporary language and design to make Physical AI feel accessible and exciting.
